@@ -2,6 +2,10 @@
 
 Cashflo.AI helps Australian individuals, families, investors and businesses explore, compare and arrange finance from an AI conversation. It covers home loans, mortgage refinancing, car and personal loans, debt consolidation, novated leasing, business acquisitions, working capital, commercial property and equipment finance. It can compare funding structures and repayments using 21 financial models, and help prepare a funding enquiry for GPS Finance Group.
 
+## Important information
+
+Cashflo.AI provides general information, indicative calculations and comparisons only. It is not personal financial, credit, legal or tax advice, and it is not a lender; lending decisions remain with lenders. Enquiries you approve go to GPS Finance Group (Growth Partners Structured Finance Pty Ltd ATF Phadke-Neelamraju Family Trust, ABN 91 480 780 022), Authorised Credit Representative CRN 000575797 of Australian Credit Licence 414426 held by AFAS Group Pty Ltd (ABN 12 134 138 686), regulated by ASIC. Serves Australia only.
+
 ## Try it
 
 Try asking:
@@ -30,4 +34,4 @@ The MCP service rejects recognised credentials, account numbers and government i
 - [Terms of use](https://gpsfinance.com.au/cashflo-ai/terms/)
 - [Support](https://gpsfinance.com.au/cashflo-ai/support/)
 
-Cashflo.AI is provided by GPS Finance Group.
+Cashflo.AI is provided by GPS Finance Group, Authorised Credit Representative CRN 000575797 of Australian Credit Licence 414426 (AFAS Group Pty Ltd), regulated by ASIC.
