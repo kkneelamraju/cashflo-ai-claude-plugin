@@ -1,7 +1,7 @@
 {
   "name": "cashflo-ai",
   "displayName": "Cashflo.AI",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Explore, compare and arrange Australian finance in your AI conversations. Home loans, refinancing, car and personal loans, business, commercial and equipment finance, with 21 financial models. When you're ready, review and authorise a funding enquiry to GPS Finance Group.",
   "author": {
     "name": "GPS Finance Group",
@@ -10,6 +10,10 @@
   },
   "homepage": "https://gpsfinance.com.au/cashflo-ai/",
   "privacyPolicyUrl": "https://gpsfinance.com.au/cashflo-ai/privacy/",
+  "termsOfServiceUrl": "https://gpsfinance.com.au/cashflo-ai/terms/",
+  "supportUrl": "https://gpsfinance.com.au/cashflo-ai/support/",
+  "documentationUrl": "https://gpsfinance.com.au/cashflo-ai/",
+  "repository": "https://github.com/kkneelamraju/cashflo-ai-claude-plugin",
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "Australian finance",
