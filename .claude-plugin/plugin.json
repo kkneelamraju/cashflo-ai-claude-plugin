@@ -2,9 +2,10 @@
   "name": "cashflo-ai",
   "displayName": "Cashflo AI",
   "version": "1.0.1",
-  "description": "Australian finance arrangement workflow. Progress purchase, business and funding objectives through 194 specialist operations for funding structures, financial modelling and user-authorised requests to GPS Finance Group. Australia only. General information only, not personal financial, credit, legal or tax advice. GPS Finance Group is Authorised Credit Representative CRN 000575797 of Australian Credit Licence 414426 held by AFAS Group Pty Ltd.",
+  "description": "Get finance through your AI. Buying a home, paying too much on your mortgage, acquiring a business, funding new contracts or replacing machinery? Explore funding options, compare financing structures and arrange finance through GPS Finance Group. No separate account required. Available Australia-wide.",
   "author": {
-    "name": "GPS Finance Group"
+    "name": "GPS Finance Group",
+    "url": "https://gpsfinance.com.au/"
   },
   "homepage": "https://gpsfinance.com.au/cashflo-ai/",
   "license": "LicenseRef-Proprietary",
