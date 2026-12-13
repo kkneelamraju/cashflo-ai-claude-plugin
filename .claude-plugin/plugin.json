@@ -4,8 +4,7 @@
   "version": "1.0.1",
   "description": "Get finance through your AI. Buying a home, paying too much on your mortgage, acquiring a business, funding new contracts or replacing machinery? Explore funding options, compare financing structures and arrange finance through GPS Finance Group. No separate account required. Available Australia-wide.",
   "author": {
-    "name": "GPS Finance Group",
-    "url": "https://gpsfinance.com.au/"
+    "name": "GPS Finance Group"
   },
   "homepage": "https://gpsfinance.com.au/cashflo-ai/",
   "license": "LicenseRef-Proprietary",
