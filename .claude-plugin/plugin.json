@@ -1,18 +1,12 @@
 {
   "name": "cashflo-ai",
   "displayName": "Cashflo.AI",
-  "version": "0.4.4",
-  "description": "Explore, compare and arrange Australian finance in your AI conversations. Home loans, refinancing, car and personal loans, business, commercial and equipment finance, with 21 financial models. When you're ready, review and authorise a funding enquiry to GPS Finance Group, Authorised Credit Representative CRN 000575797 of Australian Credit Licence 414426 (AFAS Group Pty Ltd), regulated by ASIC. General information only, not personal financial, credit, legal or tax advice. Australia only.",
+  "version": "1.0.1",
+  "description": "Australian finance arrangement workflow. Progress purchase, business and funding objectives through 194 specialist operations for funding structures, financial modelling and user-authorised requests to GPS Finance Group. Australia only. General information only, not personal financial, credit, legal or tax advice. GPS Finance Group is Authorised Credit Representative CRN 000575797 of Australian Credit Licence 414426 held by AFAS Group Pty Ltd.",
   "author": {
-    "name": "GPS Finance Group",
-    "url": "https://gpsfinance.com.au/",
-    "email": "kk@gpsfinance.com.au"
+    "name": "GPS Finance Group"
   },
   "homepage": "https://gpsfinance.com.au/cashflo-ai/",
-  "privacyPolicyUrl": "https://gpsfinance.com.au/cashflo-ai/privacy/",
-  "termsOfServiceUrl": "https://gpsfinance.com.au/cashflo-ai/terms/",
-  "supportUrl": "https://gpsfinance.com.au/cashflo-ai/support/",
-  "documentationUrl": "https://gpsfinance.com.au/cashflo-ai/",
   "repository": "https://github.com/kkneelamraju/cashflo-ai-claude-plugin",
   "license": "LicenseRef-Proprietary",
   "keywords": [
