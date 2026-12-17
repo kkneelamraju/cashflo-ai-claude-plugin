@@ -4,18 +4,14 @@ Cashflo.AI is an end-to-end Australian finance arrangement workflow operated by 
 
 ## Important information
 
-**Cashflo.AI's AI-generated outputs are not professional advice.** They provide general information, illustrative calculations and comparisons; they do not constitute personal financial, credit, legal or tax advice, a determination of loan suitability or eligibility, a lender offer or a credit approval.
-
-**Regulated credit assistance:** Growth Partners Structured Finance Pty Ltd ATF Phadke-Neelamraju Family Trust (trading as GPS Finance Group, ABN 91 480 780 022) is an Authorised Credit Representative (CRN 000575797) of AFAS Group Pty Ltd (ABN 12 134 138 686), which holds Australian Credit Licence 414426. Regulator: Australian Securities and Investments Commission (ASIC). Country served: Australia only. AFCA membership number: 119860 (separate from the credit representative number).
-
-Enquiries you explicitly approve are delivered to GPS Finance Group for professional follow-up. Qualified human credit professionals provide formal credit assistance and review individual suitability; lending decisions and binding offers remain with lenders.
+Cashflo.AI provides general information, indicative calculations and comparisons only. Cashflo.AI's AI-generated outputs are not professional advice. It is not personal financial, credit, legal or tax advice, and it is not a lender; lending decisions remain with lenders. Enquiries you approve go to GPS Finance Group (Growth Partners Structured Finance Pty Ltd ATF Phadke-Neelamraju Family Trust, ABN 91 480 780 022), Authorised Credit Representative CRN 000575797 of Australian Credit Licence 414426 held by AFAS Group Pty Ltd (ABN 12 134 138 686), regulated by the Australian Securities and Investments Commission (ASIC). Serves Australia only. Formal regulated credit assistance is provided by qualified human credit professionals at GPS Finance Group.
 
 ## Try it
 
 Try asking:
 
-1. "I'm looking to buy a property or reduce my existing mortgage costs. Help me compare indicative financing options."
-2. "I want to acquire or grow a business without unnecessarily using my cash reserves. Help me compare funding structures."
+1. "I'm looking to buy a property or reduce my existing mortgage costs. Help me work out my best financing options."
+2. "I want to acquire or grow a business without unnecessarily using my cash reserves. Help me structure the funding."
 3. "I'm ready to arrange finance. Help me get my loan sorted using the information we've already discussed."
 
 You can also start by describing your borrowing goals, available cash, existing commitments, intended purchases or funding constraints. Calculations and comparisons use the information provided; borrowing approval is a lender decision.
