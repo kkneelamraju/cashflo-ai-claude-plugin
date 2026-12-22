@@ -2,7 +2,7 @@
   "mcpServers": {
     "cashflo-ai": {
       "type": "http",
-      "url": "https://cashfloai.gpsfinance.com.au/mcp/compact"
+      "url": "https://cashfloai.gpsfinance.com.au/mcp"
     }
   }
 }
