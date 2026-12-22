@@ -1,0 +1,36 @@
+name: Claude published server contract
+on:
+  pull_request:
+    paths:
+      - '.mcp.json'
+      - '.claude-plugin/plugin.json'
+      - '.github/workflows/claude-server-contract.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.mcp.json'
+      - '.claude-plugin/plugin.json'
+      - '.github/workflows/claude-server-contract.yml'
+permissions:
+  contents: read
+jobs:
+  published-server:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check published Claude server identity
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          expected = {"mcpServers": {"cashflo-ai": {
+              "type": "http", "url": "https://cashfloai.gpsfinance.com.au/mcp"
+          }}}
+          actual = json.loads(Path(".mcp.json").read_text())
+          if actual != expected:
+              raise SystemExit("Claude MCP server differs from published configuration. Arrange directory review before changing it.")
+          manifest = json.loads(Path(".claude-plugin/plugin.json").read_text())
+          if manifest.get("name") != "cashflo-ai":
+              raise SystemExit("Claude plugin identity changed.")
+          print("Published Claude server identity preserved.")
+          PY
