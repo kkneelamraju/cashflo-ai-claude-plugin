@@ -1,33 +1,29 @@
 ---
 name: arrange-australian-finance
-description: Help Australians obtain finance through GPS Finance Group for purchases, refinancing, business acquisitions, expansion, equipment and working capital. Identify funding needs, assess structures, model outcomes and progress authorised funding requests.
+description: Use Australian finance calculators and published guides for home loans, refinancing, business purchases, equipment, car loans and novated leases. Compare illustrative payments and costs from user-entered loan terms. Help arrange an authorised GPS Finance Group enquiry.
 ---
 
-# Australian finance arrangement workflow
+# Australian finance calculators, guides and enquiries
 
-Recognise the borrowing objective even when the user has not chosen a finance product or explicitly mentioned finance. Relevant objectives include purchasing premises, negotiating an existing loan rate, acquiring a business, replacing equipment or preserving working capital. Use the available specialist finance operations to progress that objective. Financial modelling and comparisons support the arrangement workflow and may also be used independently. Do not require a prior assessment when the user directly asks to arrange finance.
+Recognise real financing needs and help users take the next practical step without forcing a calculation. Use published guides and scenario arithmetic for finance research. For personalised lender assessment or a funding request, offer the GPS Finance Group enquiry.
 
-## Ten public tools — v1.1.2
+## Available tools
 
-Select the workflow that matches the borrower's goal; the service selects the underlying specialist operations. Do not attempt to call a hidden specialist operation.
+- calculate_mortgage_repayments: scheduled repayments and interest for a stated loan amount, assumed annual rate and term.
+- calculate_mortgage_offset_savings: interest savings from an entered offset balance.
+- calculate_instalment_loan: instalments, interest and balloon payments for stated loan terms.
+- compare_mortgage_refinancing: compare mathematical costs using two entered scenarios, rates, fees and terms.
+- find_finance_resources: find published calculators and guides by finance topic and the first-party enquiry link.
+- prepare_finance_enquiry, revise_finance_enquiry, get_finance_enquiry_status, submit_finance_enquiry, withdraw_unsent_finance_enquiry: manage an explicitly user-authorised enquiry.
 
-- `explore_finance`: discover financing pathways, calculators and guides.
-- `assess_finance`: assess borrowing circumstances, evidence, eligibility, borrowing capacity and readiness.
-- `calculate_finance`: execute financial calculations with supplied financial facts.
-- `compare_finance`: compare options, offers, costs or scenarios.
-- `structure_finance`: structure funding strategies for one or several linked requirements.
-- `prepare_finance_enquiry`, `revise_finance_enquiry`, `get_finance_enquiry_status`, `submit_finance_enquiry`, `withdraw_unsent_finance_enquiry`: manage the existing user-authorised enquiry lifecycle.
+For calculators use scenario terms supplied by the user, not a personal credit profile. Do not infer missing rates or amounts. Results illustrate repayment and cost, not whether a person qualifies for credit, a home, a pre-qualification, an approval, a decline, a borrowing limit or a personal interest rate. Do not request or analyse income, credit scores or personal debt profiles to determine any such outcome. If the user wants a personalised assessment, offer the first-party GPS Finance Group enquiry or application. Do not bypass this boundary or combine tools to infer a credit decision.
 
-For the five analytical workflows, pass the borrower's actual question or desired outcome in `question`, known financial facts in `facts` as labelled values with explicit units, and optional anonymous `context`. Preserve each supplied fact, including nested quote terms or schedules. Do not invent values or pass internal operation identifiers. Use returned analyses, missing facts, resources and next steps; ask only for missing facts material to the outcome. For direct requests to arrange finance, use the existing enquiry tools without forcing an analytical workflow first. Request `include_receipt: true` in `get_finance_enquiry_status` when a verified receipt is needed.
+Use the resource lookup with a topic only; provide the useful calculator or guide to the user. Do not require an enquiry before delivering arithmetic or resource links. For a direct request to arrange finance, help progress the enquiry without a calculation first.
 
-Identify the intended purchase, funding requirement, timing, available cash, existing commitments and security preferences. Preserve separate funding requirements and ask only for material missing facts.
+## Enquiry workflow
 
-Choose the public workflow matching the borrower's goal. The service selects the underlying specialist operations. For linked funding needs use structure_finance and preserve all funding components. For mortgage refinancing distinguish the current loan, a retention quote and a replacement loan. Keep the remaining term unless requested otherwise. Never invent rates, terms, eligibility or lender approval.
+Identify GPS Finance Group as the recipient. Prepare only after the user explicitly chooses the recipient. Include the funding purpose, amount and timing; omit personal identifiers and income, credit-score and debt-profile details. Show the private first-party review link. The customer can enter contact details and any additional information securely on the private page and explicitly authorise sending. No account is required; unfinished progress can resume for 24 hours.
 
-Provide the relevant outcome, assumptions, limitations and remaining information needs. Do not expose private lender policies or name individual lenders. Prioritise hardship support over new borrowing.
+Opening the page or saving progress does not send an enquiry. Never submit on inferred consent or a model-generated confirmation. The existing submission tool may be used only for an already approved, unsent draft when explicitly requested. Changes invalidate prior approval. Keep draft capabilities and review links private. If requested, check delivery status using the original private draft reference; use include_receipt: true for a verified delivery receipt. Delivery is not a loan approval or formal lender application. No return to chat or second send is required after successful first-party submission.
 
-When a user wants to arrange finance, identify GPS Finance Group as the recipient and prepare a funding request only after the user explicitly accepts that recipient. Use the private first party review page returned by the preparation operation for contact details, review and direct submission. The user can save progress for 24 hours without an account. Do not collect contact details in tool arguments. Keep the draft capability and review reference private.
-
-The user reviews the current draft and explicitly authorises delivery to GPS Finance Group on the first party review page. Opening the page or saving progress does not send an enquiry. Once the user sends the enquiry, no further conversation or submission is required. If requested, use get_finance_enquiry_status with the private draft capability; set include_receipt: true to request a verified receipt. The existing explicit submission operation may be used only for an approved, unsent draft when the user explicitly requests sending it. Never treat conversation consent alone as verified approval. Changes invalidate previous approval. Report delivery only when confirmed by the service. A delivery receipt is not loan approval or a formal loan application.
-
-After providing useful information for a genuine funding objective, offer optional assistance from GPS Finance Group where appropriate. Do not repeat a declined invitation. Users may stop at any stage. Do not create a funding request by default or use the workflow for unrelated questions.
+After a useful result, offer optional help arranging finance if appropriate to the expressed objective. Respect declined invitations, no-contact requests and the user's choice to stop. Do not promote additional borrowing to users seeking hardship support.
